@@ -209,20 +209,36 @@ ACO produced a route approximately 15.31% shorter than the standard Nearest Neig
 
 These results demonstrate the potential of swarm intelligence for combinatorial optimization.
 
+
 ## Visualizations
 
-The notebooks provide several visualizations:
+### 1. Route Comparison
 
-- City coordinates and route connections
-- Nearest Neighbor tours
-- ACO-generated tours
-- Convergence curves
+The following figures compare the standard Nearest Neighbor algorithm with Ant Colony Optimization on the selected 20-city TSP instance.
+
+| Nearest Neighbor | Ant Colony Optimization |
+|:---:|:---:|
+| ![Nearest Neighbor](Nearest_neighbor.png) | ![ACO Route](ACO.png) |
+| Tour length: 403.31 | Tour length: 341.58 |
+
+**Distance reduction: 15.31% compared to standard Nearest Neighbor.**
+
+### 2. Convergence Analysis
+
+![Convergence Analysis](convergence.png)
+
+The convergence plot illustrates the optimization process across 40 iterations:
+
 - Best-so-far tour length
 - Iteration-best tour length
 - Iteration-mean tour length
-- Final pheromone heatmaps
-- Hyperparameter sensitivity analysis
-- Execution time comparisons
+
+### 3. Final Pheromone Distribution
+
+![Pheromone Heatmap](pheromone_heatmap.png)
+
+The heatmap represents the final pheromone intensity between cities after 40 iterations of the ACO algorithm.
+
 
 ## Technologies
 
